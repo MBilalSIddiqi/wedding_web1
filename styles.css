@@ -1,0 +1,206 @@
+:root {
+    /* Pastel Palette */
+    --header-blue: #B5E2FA;
+    --card-pink: #FAE3E3;
+    --bg-soft: #FFF9F9;
+    --btn-green: #C4E0D9;
+    --text-main: #5E5E5E;
+    --white: #FFFFFF;
+    --border-soft: rgba(0, 0, 0, 0.05);
+    
+    /* Aesthetics */
+    --radius-soft: 16px;
+    --container-width: 1000px;
+    --transition: all 0.4s ease;
+    --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-soft);
+    color: var(--text-main);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Dancing Script', cursive;
+    color: var(--text-main);
+    margin-bottom: 1.5rem;
+}
+
+h1 { font-size: clamp(3rem, 10vw, 4.5rem); line-height: 1.2; }
+h2 { font-size: clamp(2.2rem, 6vw, 3rem); text-align: center; }
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+ul { list-style: none; }
+
+img {
+    max-width: 100%;
+    display: block;
+    border-radius: var(--radius-soft);
+}
+
+/* Utilities */
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.section {
+    padding: 6rem 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background-color: var(--btn-green);
+    color: var(--text-main);
+    font-weight: 700;
+    border: none;
+    border-radius: 50px; /* Fully rounded buttons for soft feel */
+    cursor: pointer;
+    transition: var(--transition);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.btn:hover {
+    background-color: #add1c8;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(196, 224, 217, 0.4);
+}
+
+/* Navigation */
+header {
+    background-color: var(--header-blue);
+    padding: 1.5rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(181, 226, 250, 0.3);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    opacity: 0.6;
+}
+
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    width: 25px;
+    height: 2px;
+    background-color: var(--text-main);
+}
+
+/* Cards */
+.card {
+    background-color: var(--card-pink);
+    padding: 3rem 2rem;
+    border-radius: var(--radius-soft);
+    box-shadow: var(--shadow-soft);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(250, 227, 227, 0.5);
+}
+
+/* Footer */
+footer {
+    padding: 5rem 0 3rem;
+    background-color: var(--header-blue);
+    text-align: center;
+}
+
+.footer-logo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    display: block;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-links a {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.copyright {
+    font-size: 0.8rem;
+    opacity: 0.6;
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-toggle { display: flex; }
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--header-blue);
+        flex-direction: column;
+        padding: 2rem;
+        text-align: center;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+    .nav-links.active { display: flex; }
+}

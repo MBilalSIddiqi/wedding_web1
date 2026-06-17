@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story | Ethereal Events</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .page-header {
+            padding: 6rem 0 4rem;
+            text-align: center;
+            border-bottom: 1px solid var(--border-soft);
+        }
+
+        .story-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: center;
+        }
+
+        .circle-frame {
+            width: 100%;
+            padding-bottom: 100%;
+            background-color: var(--header-blue);
+            border-radius: 50%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .circle-content {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 3rem;
+            background: radial-gradient(circle at center, var(--card-pink) 0%, transparent 100%);
+        }
+
+        .value-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Ethereal Events</a>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">Our Story</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Where heart meets heritage.</h1>
+                <p style="font-size: 1.2rem; opacity: 0.7; max-width: 600px; margin: 0 auto;">A journey born from a passion for beauty, organization, and the celebration of love.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="story-layout">
+                    <div class="circle-frame">
+                        <div class="circle-content">
+                            <h2 style="margin-bottom: 0;">Our Heart</h2>
+                        </div>
+                    </div>
+                    <div>
+                        <h2 style="text-align: left; margin-bottom: 2rem;">A dream in the making.</h2>
+                        <p style="margin-bottom: 1.5rem;">Ethereal Events was founded by Clara Thorne, who spent her childhood arranging flowers and organizing neighborhood celebrations. What began as a hobby evolved into a prestigious boutique agency focused on luxury, intimacy, and grace.</p>
+                        <p style="margin-bottom: 1.5rem;">We believe that the best events aren't just seen—they are felt. Our approach is deeply personal; we don't just plan weddings, we craft immersive environments that tell your story in every petal, fabric, and flame.</p>
+                        <p>Based in the city of light, we travel wherever love calls us, bringing our signature soft aesthetic to every corner of the world.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background-color: var(--white); border-radius: 40px; margin: 0 2rem;">
+            <div class="container">
+                <h2 style="margin-bottom: 3rem;">Our Core Promises</h2>
+                <div class="value-grid">
+                    <div>
+                        <span style="font-size: 2.5rem; display: block; margin-bottom: 1.5rem;">🤍</span>
+                        <h4>Absolute Purity</h4>
+                        <p style="font-size: 0.9rem;">We maintain the highest standards of integrity and transparency in every vendor partnership.</p>
+                    </div>
+                    <div>
+                        <span style="font-size: 2.5rem; display: block; margin-bottom: 1.5rem;">🧸</span>
+                        <h4>Gentle Guidance</h4>
+                        <p style="font-size: 0.9rem;">Planning should be a joyful experience. We provide a calm, steady hand through every decision.</p>
+                    </div>
+                    <div>
+                        <span style="font-size: 2.5rem; display: block; margin-bottom: 1.5rem;">🕊️</span>
+                        <h4>Timeless Grace</h4>
+                        <p style="font-size: 0.9rem;">We avoid fleeting trends in favor of classic elegance that will look beautiful for generations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <span class="footer-logo">Ethereal Events</span>
+            <p style="opacity: 0.7; margin-bottom: 2rem;">Spreading love and creating magic since 2020.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="services.html">Services</a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Ethereal Events Co. Crafted with love. ✨</p>
+                <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;">Note: This is a demo website created for example purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

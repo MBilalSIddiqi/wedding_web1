@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethereal Events | Wedding & Event Planning</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .hero {
+            padding: 10rem 0 8rem;
+            text-align: center;
+            background: radial-gradient(circle at 50% 50%, #FAE3E3 0%, var(--bg-soft) 100%);
+            border-bottom: 1px solid var(--border-soft);
+        }
+
+        .hero-content h1 {
+            margin-bottom: 2rem;
+            text-shadow: 2px 2px 0 rgba(255, 255, 255, 0.5);
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            opacity: 0.8;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 4rem;
+        }
+
+        .heart-divider {
+            color: var(--card-pink);
+            font-size: 2rem;
+            margin: 3rem 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Ethereal Events</a>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Creating moments that last a lifetime.</h1>
+                    <p>Bespoke wedding and event planning services designed with a touch of magic and a whole lot of love.</p>
+                    <a href="services.html" class="btn">View Our Packages</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>A gentle touch for your big day.</h2>
+                <div class="heart-divider">❦</div>
+                <div class="feature-grid">
+                    <div class="card">
+                        <span style="font-size: 3rem; display: block; margin-bottom: 1.5rem;">🌸</span>
+                        <h3>Bespoke Design</h3>
+                        <p>We work with you to curate every tiny detail, ensuring your event reflects your unique love story.</p>
+                    </div>
+                    <div class="card">
+                        <span style="font-size: 3rem; display: block; margin-bottom: 1.5rem;">🦢</span>
+                        <h3>Full Coordination</h3>
+                        <p>From vendor management to day-of logistics, we handle the stress so you can focus on the joy.</p>
+                    </div>
+                    <div class="card">
+                        <span style="font-size: 3rem; display: block; margin-bottom: 1.5rem;">🕊️</span>
+                        <h3>Timeless Decor</h3>
+                        <p>Creating elegant atmospheres with soft textures, gentle lighting, and classic floral arrangements.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background-color: var(--white); border-radius: 40px; margin: 0 2rem;">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; align-items: center;">
+                    <div style="height: 400px; background-color: var(--card-pink); border-radius: var(--radius-soft); display: flex; align-items: center; justify-content: center; position: relative;">
+                        <span style="font-family: 'Dancing Script', cursive; font-size: 3rem; opacity: 0.2;">Love Stories</span>
+                        <div style="position: absolute; top: -20px; left: -20px; width: 100px; height: 100px; background-color: var(--header-blue); border-radius: 50%; opacity: 0.3; z-index: -1;"></div>
+                    </div>
+                    <div>
+                        <h2>Ready to begin your forever?</h2>
+                        <p style="margin-bottom: 2.5rem; opacity: 0.8;">Our consultation is the first step in turning your vision into a reality. We'd be honored to be part of your journey.</p>
+                        <a href="contact.html" class="btn" style="background-color: var(--header-blue);">Say Hello</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <span class="footer-logo">Ethereal Events</span>
+            <p style="opacity: 0.7; margin-bottom: 2rem;">Spreading love and creating magic since 2020.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="services.html">Services</a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Ethereal Events Co. Crafted with love. ✨</p>
+                <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;">Note: This is a demo website created for example purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

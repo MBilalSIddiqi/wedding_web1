@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Ethereal Events</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .page-header {
+            padding: 6rem 0 4rem;
+            text-align: center;
+            border-bottom: 1px solid var(--border-soft);
+        }
+
+        .services-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .package-price {
+            font-size: 2rem;
+            font-family: 'Dancing Script', cursive;
+            color: var(--text-main);
+            margin: 1.5rem 0;
+            display: block;
+        }
+
+        .feature-list {
+            margin-bottom: 2.5rem;
+            text-align: left;
+            padding: 0 1rem;
+        }
+
+        .feature-list li {
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .feature-list li::before {
+            content: '☁️';
+            font-size: 0.8rem;
+        }
+
+        .custom-cta {
+            background-color: var(--header-blue);
+            padding: 5rem 0;
+            text-align: center;
+            margin-top: 6rem;
+            border-radius: 40px 40px 0 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Ethereal Events</a>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Bespoke Packages</h1>
+                <p style="font-size: 1.2rem; opacity: 0.7; max-width: 600px; margin: 0 auto;">Tailored levels of support to ensure your planning process is as gentle as the day itself.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="services-layout">
+                    <!-- Package 1 -->
+                    <div class="card">
+                        <h3>The Morning Dew</h3>
+                        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 700;">Day-of Coordination</span>
+                        <span class="package-price">Starting at $1,500</span>
+                        <ul class="feature-list">
+                            <li>8 Hours of Day-of Support</li>
+                            <li>Vendor Point-of-Contact</li>
+                            <li>Detailed Timeline Creation</li>
+                            <li>Emergency Kit Access</li>
+                        </ul>
+                        <a href="contact.html" class="btn">Inquire Now</a>
+                    </div>
+
+                    <!-- Package 2 -->
+                    <div class="card" style="transform: scale(1.05); border: 2px solid var(--header-blue);">
+                        <div style="background-color: var(--header-blue); color: var(--text-main); display: inline-block; padding: 0.3rem 1rem; border-radius: 20px; font-size: 0.7rem; font-weight: 800; margin-bottom: 1.5rem;">MOST CHERISHED</div>
+                        <h3>The Soft Sunset</h3>
+                        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 700;">Partial Planning</span>
+                        <span class="package-price">Starting at $3,200</span>
+                        <ul class="feature-list">
+                            <li>Design & Moodboard Creation</li>
+                            <li>Vendor Recommendations</li>
+                            <li>Monthly Sync Meetings</li>
+                            <li>Full Day-of Management</li>
+                        </ul>
+                        <a href="contact.html" class="btn">Inquire Now</a>
+                    </div>
+
+                    <!-- Package 3 -->
+                    <div class="card">
+                        <h3>The Ethereal Dream</h3>
+                        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 700;">Full Planning & Design</span>
+                        <span class="package-price">Starting at $6,000</span>
+                        <ul class="feature-list">
+                            <li>Unlimited Consultations</li>
+                            <li>Budget Management</li>
+                            <li>Venue Sourcing & Tours</li>
+                            <li>Custom Decor Installation</li>
+                        </ul>
+                        <a href="contact.html" class="btn">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="custom-cta">
+            <div class="container">
+                <h2 style="margin-bottom: 1.5rem;">Looking for something unique?</h2>
+                <p style="margin-bottom: 3rem; max-width: 500px; margin-left: auto; margin-right: auto;">We also offer a la carte services for micro-weddings, baby showers, and intimate proposals.</p>
+                <a href="contact.html" class="btn" style="background-color: var(--btn-green);">Let's Build Your Dream</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <span class="footer-logo">Ethereal Events</span>
+            <p style="opacity: 0.7; margin-bottom: 2rem;">Spreading love and creating magic since 2020.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Story</a>
+                <a href="services.html">Services</a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Ethereal Events Co. Crafted with love. ✨</p>
+                <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;">Note: This is a demo website created for example purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
